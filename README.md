@@ -91,4 +91,4 @@ To use it on a phone, it must be served over HTTPS. The easiest way is to deploy
 - Side-view guidance from Dr. Rodrigo Bini (La Trobe University).
 - Pose detection by [Google MediaPipe](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker).
 
-Built by Trisha.
+Built by Trisha Singh
